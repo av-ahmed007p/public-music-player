@@ -1,0 +1,9 @@
+# Public Music player — Desktop Releases
+
+This repository hosts the public Windows and Linux desktop installers and auto-update metadata for **Public Music player**.
+
+- Windows: `Public-Music-player-Setup.exe`
+- Linux: `Public-Music-player.AppImage` / `Public-Music-player.deb`
+- Auto-update metadata: `latest.yml` / `latest-linux.yml`
+
+Download the latest release: https://github.com/av-ahmed007p/public-music-player/releases/latest
