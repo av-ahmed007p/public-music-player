@@ -1,6 +1,6 @@
 # Public Music player — Desktop and Android Releases
 
-This repository hosts the public Windows and Linux desktop installers and auto-update metadata for **Public Music player**.
+This repository hosts the public Windows and Linux and Android desktop installers and auto-update metadata for **Public Music player**.
 
 - Windows: `Public-Music-player-Setup.exe`
 - Linux: `Public-Music-player.AppImage` / `Public-Music-player.deb`
