@@ -1,4 +1,4 @@
-# Public Music player — Desktop Releases
+# Public Music player — Desktop and Android Releases
 
 This repository hosts the public Windows and Linux desktop installers and auto-update metadata for **Public Music player**.
 
