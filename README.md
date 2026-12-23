@@ -5,5 +5,6 @@ This repository hosts the public Windows and Linux desktop installers and auto-u
 - Windows: `Public-Music-player-Setup.exe`
 - Linux: `Public-Music-player.AppImage` / `Public-Music-player.deb`
 - Auto-update metadata: `latest.yml` / `latest-linux.yml`
+- Android: `Public-Music-player.apk`
 
 Download the latest release: https://github.com/av-ahmed007p/public-music-player/releases/latest
